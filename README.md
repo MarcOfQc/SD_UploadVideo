@@ -251,4 +251,4 @@ components:
 - Completed transcoded handler: Return the message to the queue so it can be processed again
 
 ## AI usage
-Thread on chatGPT: https://chatgpt.com/share/69f55558-d378-83ea-af6f-b0ad0c37094f
+Thread on chatGPT: https://chatgpt.com/share/69f87d93-0058-83ea-a7ab-723ce5f4e15b
